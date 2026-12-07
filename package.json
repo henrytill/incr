@@ -24,7 +24,6 @@
   ],
   "scripts": {
     "prepare": "tsc",
-    "lint": "eslint src test",
     "fmt": "prettier --write src test",
     "build": "tsc",
     "start": "tsc -w",
@@ -32,14 +31,8 @@
     "test": "node --test 'test/**/*.test.js'"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.6",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
-  },
-  "overrides": {
-    "minimatch": "^11.0.5"
   }
 }
